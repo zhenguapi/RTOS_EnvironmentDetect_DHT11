@@ -1,0 +1,75 @@
+# ============================================================
+# STM32CubeMX + FreeRTOS + Keil MDK-ARM 项目 .gitignore
+# 智能环境检测系统 (DHT11 + ESP8266)
+# ============================================================
+
+# === MDK-ARM 构建产物 ===
+MDK-ARM/777DHT11TransplantTest/
+MDK-ARM/*.uvguix.*
+
+# === Keil MDK 日志文件 ===
+MDK-ARM/*.log
+MDK-ARM/*.log.lock
+MDK-ARM/.vscode/*.log
+MDK-ARM/.vscode/*.log.lock
+
+# === 编译中间文件 ===
+*.o
+*.d
+*.crf
+*.dep
+*.iex
+*.lst
+
+# === 链接/输出文件 ===
+*.axf
+*.hex
+*.bin
+*.elf
+*.lnp
+*.sct
+*.map
+*.htm
+*.build_log.htm
+
+# === 备份和临时文件 ===
+*.bak
+*.tmp
+*.~
+
+# === IDE 临时文件 ===
+*.uvguix.*
+*.scvd~
+
+# === JLink / 调试器 ===
+JLinkLog.txt
+JLinkSettings.ini
+
+# === Windows ===
+Thumbs.db
+Desktop.ini
+
+# === macOS ===
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# === VS Code (保留 c_cpp_properties.json 用于 IntelliSense 配置) ===
+MDK-ARM/.vscode/*
+!MDK-ARM/.vscode/c_cpp_properties.json
+
+# === CubeMX 备份 ===
+*.ioc.bak
+.mxproject.bak
+
+# ============================================================
+# CMSIS 未使用组件 (STM32F103 + FreeRTOS 项目不需要)
+# 保留：Include/, Device/ST/STM32F1xx/, RTOS2/
+# ============================================================
+Drivers/CMSIS/Core_A/
+Drivers/CMSIS/Core/
+Drivers/CMSIS/DSP/
+Drivers/CMSIS/docs/
+Drivers/CMSIS/Lib/
+Drivers/CMSIS/NN/
+Drivers/CMSIS/RTOS/
